@@ -1,0 +1,64 @@
+/* Combinaciones de color (al menos 3) */
+:root[data-theme='ocean'] {
+  --bg-color: #f4f7fb;
+  --surface-color: #ffffff;
+  --primary-color: #0f4c81;
+  --secondary-color: #1e88e5;
+  --text-color: #1a202c;
+  --muted-text: #4a5568;
+  --border-color: #cbd5e1;
+}
+
+:root[data-theme='forest'] {
+  --bg-color: #f2f7f4;
+  --surface-color: #ffffff;
+  --primary-color: #1b4332;
+  --secondary-color: #2d6a4f;
+  --text-color: #132a13;
+  --muted-text: #3a5a40;
+  --border-color: #b7e4c7;
+}
+
+:root[data-theme='sunset'] {
+  --bg-color: #fff8f2;
+  --surface-color: #ffffff;
+  --primary-color: #9a3412;
+  --secondary-color: #ea580c;
+  --text-color: #291d18;
+  --muted-text: #5c473e;
+  --border-color: #fed7aa;
+}
+
+/* Tamaños de letra: pequeño, medio, normal, grande y extragrande */
+:root[data-font-size='pequeno'] {
+  --base-font-size: 13px;
+}
+
+:root[data-font-size='medio'] {
+  --base-font-size: 14.5px;
+}
+
+:root[data-font-size='normal'] {
+  --base-font-size: 16px;
+}
+
+:root[data-font-size='grande'] {
+  --base-font-size: 19px;
+}
+
+:root[data-font-size='extragrande'] {
+  --base-font-size: 22px;
+}
+
+/* Tipos de letra */
+:root[data-font-family='sans'] {
+  --font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+:root[data-font-family='serif'] {
+  --font-family: Georgia, 'Times New Roman', serif;
+}
+
+:root[data-font-family='mono'] {
+  --font-family: 'Courier New', Courier, monospace;
+}
