@@ -8,6 +8,12 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 In the project directory, you can run:
 
+### Instalación
+
+Para instalar las dependencias del proyecto, abre una terminal en la raíz del repositorio y ejecuta:
+
+`npm install`
+
 ### `npm start`
 
 Runs the app in the development mode.\
